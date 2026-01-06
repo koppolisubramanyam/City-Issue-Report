@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an Issue</title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+    <div class="report-container">
+        <h2>Report Issue</h3>
+        <p>Fill the form to report an Issue</p>
+
+        <form id="issueForm">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter Your Name">
+
+            <label for="area">Area / Location</label>
+            <input type="text" id="area" placeholder="Enter area / location"><br>
+
+            <label for="issueType">Issue Type</label>
+            <select id="issueType">
+
+                <option value="">---Select Issue---</option>
+                <option value="Pothole">Pothole</option>
+                <option value="StreetLights">Street Lights</option>
+                <option value="Garbage">Garbage</option>
+                <option value="RoadDust">Road Dust</option>
+                <option value="WaterLeakage">WaterLeakage</option>
+                <option value="Other">Other</option>
+
+            </select>
+
+            <label for="description">Description</label>
+            <textarea id="description" placeholder="Describe the issue"></textarea><br>
+
+            <label for="priority">Priority</label>
+            <select id="priority">
+                <option value="low">LOW</option>
+                <option value="medium">MEDIUM</option>
+                <option value="high">HIGH</option>
+            </select><br>
+
+            <label for="image">Upload Image(Optional)</label>
+            <input type="file" id="image" accept="image/*"><br>
+
+            <button id="submit">Submit Issue</button>
+        </form>
+
+        <div id="message"></div>
+
+
+        <a href="./index.html">Back to Home Page</a>
+
+
+
+        <script src="./report.js"></script>
+    </div>
+</body>
+</html>

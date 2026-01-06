@@ -1,0 +1,104 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DashBoard Issues</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <h2>DashBoard Issues</h2><br>
+        <p>View Your all Issues in DashBoard</p><br>
+
+        <div class="filters">
+
+            <select id="filterIssues">
+                <option value="">---All Issue Types---</option>
+                <option value="Pothole">Pothole</option>
+                <option value="StreetLight">StreetLight</option>
+                <option value="Garbage">Garbage</option>
+                <option value="RoadDust">RoadDust</option>
+                <option value="WaterLeakage">WaterLeakage</option>
+            </select><br>
+
+            <select id="filterPriority">
+                <option value="">--Filter Priority</option>
+                <option value="Low">LOW</option>
+                <option value="medium">MEDIUM</option>
+                <option value="high">HIGH</option>
+            </select><br>
+
+
+            <input type="text" id="search area" placeholder="Search By Area.....">
+
+
+            <div class="issueContainer">
+
+
+            <a href="./index.html">Back To HomePage</a>
+
+            </div>
+
+            
+
+
+
+
+        </div>
+    </div>
+    <script src="./dashboard.js"></script>
+    
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DashBoard Issues</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <h2>DashBoard Issues</h2>
+        <p>View Your all Issues in DashBoard</p>
+
+        <!-- Filters -->
+        <div class="filters">
+
+            <select id="filterIssues">
+                <option value="">---All Issue Types---</option>
+                <option value="Pothole">Pothole</option>
+                <option value="StreetLight">StreetLight</option>
+                <option value="Garbage">Garbage</option>
+                <option value="RoadDust">RoadDust</option>
+                <option value="WaterLeakage">WaterLeakage</option>
+            </select>
+
+            <select id="filterPriority">
+                <option value="">--Filter Priority--</option>
+                <option value="Low">LOW</option>
+                <option value="Medium">MEDIUM</option>
+                <option value="High">HIGH</option>
+            </select>
+
+            <input type="text" id="searchArea" placeholder="Search By Area.....">
+
+        </div>
+
+        <div id="issuesContainer"></div>
+
+        <a href="./index.html">Back To HomePage</a>
+
+    </div>
+
+    <script src="./dashboard.js"></script>
+</body>
+</html>
