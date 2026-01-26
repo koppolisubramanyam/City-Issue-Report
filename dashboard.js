@@ -1,4 +1,4 @@
-const adminPassword = "admin123"; // you can change this
+const adminPassword = "subbu123"; 
 
 const enteredPassword = prompt("Enter Admin Password:");
 
@@ -122,12 +122,6 @@ var markResolved = (id) => {
 };
 
 displayIssues()
-
-
-
-
-
-
 
 
 

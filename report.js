@@ -41,7 +41,7 @@ form.addEventListener("submit", (e) => {
   };
 
   if (file) {
-    reader.readAsDataURL(file); //  converting image to Base64
+    reader.readAsDataURL(file); 
   } else {
     reader.onload(); 
   }
