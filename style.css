@@ -1,11 +1,15 @@
-*{
-    margin: 5px;
-    padding: 5px;
-    box-sizing:border-box;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 
-
+button {
+    min-width: 120px;
+    font-size: 15px;
+    
+}
 
 body {
     font-family: Arial, sans-serif;
@@ -18,20 +22,22 @@ body {
 
 .home-container,
 .report-container,
-.dashboard-container
-{
+.dashboard-container {
     background-color: #564;
     max-width: 600px;
-    padding: 25px;
-    border-radius: 10px;
-    margin: auto;
-    box-shadow: 14px 14px 10px rgba(0,0,14,14);
-
+    width: 100%;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 0 auto;
+    box-shadow: 8px 8px 12px rgba(0, 0, 0, 0.35);
+}
+.dashboard-container a{
+    color: orange;
 }
 
 h1,h2{
     text-align: center;
-    /* margin-bottom: 10px; */
+    margin-bottom: 10px;
 }
 a{
     text-align: center;
@@ -41,7 +47,8 @@ a{
 .btn-group{
     display:flex;
     justify-content: center;
-    gap: 0px;
+    flex-direction: column;
+    gap: 15px;
 
 }
 
@@ -50,6 +57,7 @@ a{
     border-radius: 8px;
     background-color:chocolate;
     cursor: pointer;
+
 }
 .btn-group button:hover{
     background-color: #5463;
@@ -79,7 +87,6 @@ textarea {
     height: 80px;
 }
 
-/* SUBMIT BUTTON */
 form button {
     margin-top: 10px;
     padding: 10px;
@@ -94,7 +101,6 @@ form button:hover {
     background-color: #1e7e34;
 }
 
-/* FILTER SECTION (DASHBOARD) */
 .filters {
     display: flex;
     flex-direction: column;
@@ -102,20 +108,18 @@ form button:hover {
     margin-bottom: 20px;
 }
 
-/* ISSUE CARDS */
 #issuesContainer {
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 
-/* LINK STYLES */
 a {
     display: block;
     margin-top: 15px;
     text-align: center;
-    text-decoration: none;
-    color: #e88a07;
+    text-decoration:none;
+    color: white;
 }
 
 #message {
@@ -128,6 +132,28 @@ a:hover {
     text-decoration: underline;
 }
 
+.issue-card {
+    background-color: rgba(255,255,255,0.08);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.issue-card img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 6px;
+}
+
+@media (min-width: 768px) {
+    .btn-group {
+        flex-direction: row;  
+    }
+}
+
 
 @media (min-width: 768px) {
     .filters {
@@ -136,15 +162,27 @@ a:hover {
 }
 
 
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
 
+    .dashboard-container,
+    .report-container,
+    .home-container {
+        padding: 15px;
+    }
 
-
-.issue-card {
-    background-color: rgba(255,255,255,0.08);
-    padding: 15px;
-    margin-bottom: 15px;
-    border-radius: 10px;
+    h1, h2 {
+        font-size: 20px;
+    }
 }
+
+
+
+
+
+
 
 
 
